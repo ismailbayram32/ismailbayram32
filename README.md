@@ -38,12 +38,12 @@ Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyi
 
 ## 📌 Projelerim
 🧩 Bazı projeler:
-- 🛡️ [Local CTF & Cybersecurity RAG Assistant (Python)](https://github.com/ismailbayram32/ctf-rag-assistant) — sıfır harici bağımlılıklı, Ollama + hibrit RAG destekli yerel CTF ve siber güvenlik asistanı (CSP/CSRF korumalı Web UI, SQLite WAL, CI)
-- ✈️ [Airline Management System (Java)](https://github.com/ismailbayram32/airline-management-system) — uçuş, yolcu ve rezervasyon yönetimi üzerine Java tabanlı sistem
-- 🔴 [Triversi (3-Player Reversi)](https://github.com/ismailbayram32/triversi-game) — 3 kişilik Reversi oyunu (dinamik board, C)  
-- 📚 [Library Automation System (C)](https://github.com/ismailbayram32/library-automation-system) — linked list + CSV tabanlı mini database sistemi  
-- 🧮 [Numerical Analysis Solver (C)](https://github.com/ismailbayram32/numerical-analysis-solver) — expression parser + sayısal analiz yöntemleriyle denklem çözümü 
-- 🚀 [Turkish Language Modeling & Optimizer Benchmark](https://github.com/ismailbayram32/turkish-nlp-modeling) — PyTorch ile Türkçe veri üzerinde GD, SGD ve Adam optimizasyon algoritmalarının karşılaştırılması.
+- 🛡️ [Local CTF & Cybersecurity RAG Assistant](https://github.com/ismailbayram32/ctf-rag-assistant) *(Python)* — Sıfır harici bağımlılıklı, Ollama + hibrit RAG destekli yerel CTF ve siber güvenlik asistanı (CSP/CSRF korumalı Web UI, SQLite WAL, CI)
+- 🚀 [Turkish Language Modeling & Optimizer Benchmark](https://github.com/ismailbayram32/turkish-nlp-modeling) *(Python / PyTorch)* — Türkçe veri üzerinde GD, SGD ve Adam optimizasyon algoritmalarının karşılaştırılması
+- ✈️ [Airline Management System](https://github.com/ismailbayram32/airline-management-system) *(Java)* — Uçuş, yolcu ve rezervasyon yönetimi üzerine nesne yönelimli sistem
+- 🧮 [Numerical Analysis Solver](https://github.com/ismailbayram32/numerical-analysis-solver) *(C)* — Expression parser + sayısal analiz yöntemleriyle denklem çözümü
+- 🔴 [Triversi (3-Player Reversi)](https://github.com/ismailbayram32/triversi-game) *(C)* — Dinamik board yapısına sahip 3 kişilik Reversi oyunu
+- 📚 [Library Automation System](https://github.com/ismailbayram32/library-automation-system) *(C)* — Linked list + CSV tabanlı mini veritabanı sistemi
 
 ---
 
