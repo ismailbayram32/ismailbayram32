@@ -36,18 +36,16 @@ Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyi
 
 ---
 
-### 📌 Öne Çıkan Projeler
-
-* 🛡️ **[Local CTF & Cybersecurity RAG Assistant]((https://github.com/ismailbayram32/ctf-rag-assistant))** *(Python)*  
-  Sıfır harici bağımlılıkla çalışan, Ollama ve hibrit RAG mimarisi destekli yerel CTF ve siber güvenlik asistanı. CSP/CSRF korumalı Web UI, SQLite WAL mimarisi ve CI test akışı içerir.
-* 🚀 **[Turkish Language Modeling & Optimizer Benchmark](REPO_LINKI)** *(Python / PyTorch)*  
-  Türkçe veri seti üzerinde GD, SGD ve Adam optimizasyon algoritmalarının performans ve yakınsama karşılaştırması.
-* ✈️ **[Airline Management System](REPO_LINKI)** *(Java)*  
-  Uçuş, yolcu ve rezervasyon akışlarını yöneten nesne yönelimli sistem mimarisi.
-* 🧮 **[Numerical Analysis Solver](REPO_LINKI)** *(C)*  
-  Özel ifade ayrıştırıcı (expression parser) ve sayısal analiz algoritmalarıyla dinamik denklem çözücü.
-* 🔴 **[Triversi](REPO_LINKI)** *(C)*  
-  Dinamik bellek yönetimi ile geliştirilmiş 3 oyunculu Reversi strateji oyunu.
+## 📌 Projelerim
+🧩 Bazı projeler:
+- 🛡️ [Local CTF & Cybersecurity RAG Assistant (Python)](https://github.com/ismailbayram32/ctf-rag-assistant) — sıfır harici bağımlılıklı, Ollama + hibrit RAG destekli yerel CTF ve siber güvenlik asistanı (CSP/CSRF korumalı Web UI, SQLite WAL, CI)
+- 🔴 [Triversi (3-Player Reversi)](https://github.com/ismailbayram32/triversi-game) — 3 kişilik Reversi oyunu (dinamik board, C)  
+- 📚 [Library Automation System (C)](https://github.com/ismailbayram32/library-automation-system) — linked list + CSV tabanlı mini database sistemi  
+- 🧮 [Numerical Analysis Solver (C)](https://github.com/ismailbayram32/numerical-analysis-solver) — expression parser + sayısal analiz yöntemleriyle denklem çözümü  
+- ✈️ [Airline Management System (Java)](https://github.com/ismailbayram32/airline-management-system) — uçuş, yolcu ve rezervasyon yönetimi üzerine Java tabanlı sistem
+- 🚀 [Turkish Language Modeling & Optimizer Benchmark](https://github.com/ismailbayram32/turkish-nlp-modeling) — PyTorch ile Türkçe veri üzerinde GD, SGD ve Adam optimizasyon algoritmalarının karşılaştırılması.
+- 🏊 [42 C Piscine Solutions](https://github.com/ismailbayram32/42-C-Piscine) — 42 Piscine havuz soruları çözümleri  
+- 🤖 [First ROS Project](https://github.com/ismailbayram32/Ilk-Ros-Denemesi) — ROS temelleri ve ilk denemeler
 
 ---
 
