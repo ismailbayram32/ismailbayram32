@@ -1,4 +1,4 @@
-# Merhaba, ben İsmail Bayram 👋
+# Merhaba, ben İsmail Bayram
 **Bilgisayar Mühendisliği Öğrencisi | Siber Güvenlik & Yazılım Geliştirme**
 
 Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Siber güvenlik alanında **ofansif güvenlik (Red Team)** odağımı, **savunma (Blue Team / SOC)** temelleri ve yazılım geliştirme pratiğiyle birleştiriyorum. Sistem, ağ ve uygulama katmanlarında hem saldırı yüzeylerini analiz eden hem de bu süreçleri otomatize eden araçlar geliştirmeye odaklanıyorum.
