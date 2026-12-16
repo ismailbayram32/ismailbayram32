@@ -55,4 +55,4 @@ Satranç ♟️ • Matematik 📐 • Formula 1 🏎️
 ### 📫 İletişim
 * 📧 **E-posta:** ismbyrm32@gmail.com
 * 💼 **LinkedIn:** [linkedin.com/in/ismailbayram32](https://www.linkedin.com/in/ismailbayram32)
-* 🚩 **TryHackMe:** [tryhackme.com/p/KULLANICI_ADIN](https://tryhackme.com/p/KULLANICI_ADIN)
+* 🚩 **TryHackMe:** [tryhackme.com/p/ismbyrm32](https://tryhackme.com/p/ismbyrm32)
