@@ -38,13 +38,14 @@
 - Git / GitHub
 - Wireshark
 - Nmap
-- Burp Suite (learning)
-- Metasploit (learning)
+- Burp Suite
+- Metasploit
 
 ---
 
 ## 📌 Projelerim
 🧩 Bazı projeler:
+- 🛡️ [Local CTF & Cybersecurity RAG Assistant (Python)](https://github.com/ismailbayram32/ctf-rag-assistant) — sıfır harici bağımlılıklı, Ollama + hibrit RAG destekli yerel CTF ve siber güvenlik asistanı (CSP/CSRF korumalı Web UI, SQLite WAL, CI)
 - 🔴 [Triversi (3-Player Reversi)](https://github.com/ismailbayram32/triversi-game) — 3 kişilik Reversi oyunu (dinamik board, C)  
 - 📚 [Library Automation System (C)](https://github.com/ismailbayram32/library-automation-system) — linked list + CSV tabanlı mini database sistemi  
 - 🧮 [Numerical Analysis Solver (C)](https://github.com/ismailbayram32/numerical-analysis-solver) — expression parser + sayısal analiz yöntemleriyle denklem çözümü  
