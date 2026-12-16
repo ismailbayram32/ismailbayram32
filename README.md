@@ -7,7 +7,7 @@ Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyi
 
 ### 🛡️ Deneyim & Eğitim Süreçleri
 
-* **Siber Güvenlik Stajyeri — İhlas Holding A.Ş.(Bilgi Güvenliği ve Kalite Direktörlüğü)**  
+* **Siber Güvenlik Stajyeri — İhlas Holding A.Ş. (Bilgi Güvenliği ve Kalite Direktörlüğü)**  
   OSINT, ağ trafiği analizi (Wireshark, Nmap), Active Directory & Kerberos güvenliği, OWASP Top 10, CVSS skorlama, EDR/XDR, siber tehdit istihbaratı (CTI), kod güvenliği ve sistem sıkılaştırma süreçlerinde uygulamalı deneyim.
 * **Siber Vatan Eğitim Programı**  
   Ağ güvenliği, sistem güvenliği ve uygulamalı siber güvenlik süreçlerine yönelik teknik eğitim ve pratikler.
@@ -37,7 +37,7 @@ Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyi
 ---
 
 ## 📌 Projelerim
-🧩 Bazı projeler:
+
 - 🛡️ [Local CTF & Cybersecurity RAG Assistant](https://github.com/ismailbayram32/ctf-rag-assistant) *(Python)* — Sıfır harici bağımlılıklı, Ollama + hibrit RAG destekli yerel CTF ve siber güvenlik asistanı (CSP/CSRF korumalı Web UI, SQLite WAL, CI)
 - 🚀 [Turkish Language Modeling & Optimizer Benchmark](https://github.com/ismailbayram32/turkish-nlp-modeling) *(Python / PyTorch)* — Türkçe veri üzerinde GD, SGD ve Adam optimizasyon algoritmalarının karşılaştırılması
 - ✈️ [Airline Management System](https://github.com/ismailbayram32/airline-management-system) *(Java)* — Uçuş, yolcu ve rezervasyon yönetimi üzerine nesne yönelimli sistem
