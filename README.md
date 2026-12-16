@@ -7,7 +7,7 @@ Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyi
 
 ### 🛡️ Deneyim & Eğitim Süreçleri
 
-* **Siber Güvenlik Stajyeri — İhlas Holding (Bilgi Güvenliği ve Kalite Direktörlüğü)**  
+* **Siber Güvenlik Stajyeri — İhlas Holding A.Ş.(Bilgi Güvenliği ve Kalite Direktörlüğü)**  
   OSINT, ağ trafiği analizi (Wireshark, Nmap), Active Directory & Kerberos güvenliği, OWASP Top 10, CVSS skorlama, EDR/XDR, siber tehdit istihbaratı (CTI), kod güvenliği ve sistem sıkılaştırma süreçlerinde uygulamalı deneyim.
 * **Siber Vatan Eğitim Programı**  
   Ağ güvenliği, sistem güvenliği ve uygulamalı siber güvenlik süreçlerine yönelik teknik eğitim ve pratikler.
