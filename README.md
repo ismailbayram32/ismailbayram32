@@ -38,7 +38,7 @@ Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyi
 
 ### 📌 Öne Çıkan Projeler
 
-* 🛡️ **[Local CTF & Cybersecurity RAG Assistant](REPO_LINKI)** *(Python)*  
+* 🛡️ **[Local CTF & Cybersecurity RAG Assistant]((https://github.com/ismailbayram32/ctf-rag-assistant))** *(Python)*  
   Sıfır harici bağımlılıkla çalışan, Ollama ve hibrit RAG mimarisi destekli yerel CTF ve siber güvenlik asistanı. CSP/CSRF korumalı Web UI, SQLite WAL mimarisi ve CI test akışı içerir.
 * 🚀 **[Turkish Language Modeling & Optimizer Benchmark](REPO_LINKI)** *(Python / PyTorch)*  
   Türkçe veri seti üzerinde GD, SGD ve Adam optimizasyon algoritmalarının performans ve yakınsama karşılaştırması.
