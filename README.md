@@ -1,71 +1,62 @@
-<h1 align="center">Selam, ben İsmail Bayram</h1>
-<h3 align="center">Computer Engineering Student | Cybersecurity & Software Development</h3>
+# Merhaba, ben İsmail Bayram 👋
+**Bilgisayar Mühendisliği Öğrencisi | Siber Güvenlik & Yazılım Geliştirme**
+
+Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Siber güvenlik alanında **ofansif güvenlik (Red Team)** odağımı, **savunma (Blue Team / SOC)** temelleri ve yazılım geliştirme pratiğiyle birleştiriyorum. Sistem, ağ ve uygulama katmanlarında hem saldırı yüzeylerini analiz eden hem de bu süreçleri otomatize eden araçlar geliştirmeye odaklanıyorum.
 
 ---
 
-## 🚀 Hakkımda
-🎓 Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği öğrencisiyim.  
-🛡️ Siber güvenlik ve yazılım geliştirme alanlarına ilgim var.  
-💻 C, Java ve Python ile projeler geliştiriyorum.  
-📌 Network, Linux ve sistem temellerini güçlendirme sürecindeyim.  
-♟️ Satranç, matematik ve Formula 1 ilgimi çeken alanlardan.
+### 🛡️ Deneyim & Eğitim Süreçleri
+
+* **Siber Güvenlik Stajyeri — İhlas Holding (Bilgi Güvenliği ve Kalite Direktörlüğü)**  
+  OSINT, ağ trafiği analizi (Wireshark, Nmap), Active Directory & Kerberos güvenliği, OWASP Top 10, CVSS skorlama, EDR/XDR, siber tehdit istihbaratı (CTI), kod güvenliği ve sistem sıkılaştırma süreçlerinde uygulamalı deneyim.
+* **Siber Vatan Eğitim Programı**  
+  Ağ güvenliği, sistem güvenliği ve uygulamalı siber güvenlik süreçlerine yönelik teknik eğitim ve pratikler.
+* **CCNA (Cisco Certified Network Associate) Eğitimi**  
+  Ağ mimarisi, TCP/IP, subnetting, yönlendirme/anahtarlama (routing & switching) ve ağ güvenliği üzerine sertifikasyon hazırlığı.
 
 ---
 
-## 🎯 Şu an ne yapıyorum?
-- 🛡️ Siber güvenlik temellerini öğreniyorum  
-- 🐧 Linux ve networking bilgisini geliştiriyorum  
-- 🧠 C ile sistem programlama projeleri yazıyorum  
-- 📚 Udemy üzerinden Ethical Hacking + Virtualization dersleri alıyorum  
-- 🛠️ GitHub’ı aktif şekilde portfolyo için kullanıyorum
+### 🎯 Güncel Odak
+
+* 🚩 **CTF & Lab Pratikleri:** TryHackMe ve CTF senaryolarında web güvenliği, PCAP trafik analizi, keşif (reconnaissance) ve kriptografi çözümleri.
+* 🛠️ **Güvenlik Araçları Geliştirme:** Siber güvenlik ve pentest araçlarını (Nmap, sqlmap, Wireshark, gobuster vb.) tek bir web arayüzünde birleştirip çıktılarını ayrıştıran otomasyon projeleri ve yerel yapay zeka destekli güvenlik asistanları.
+* 💻 **Yazılım & Sistem:** Python, C ve Java (Spring Boot) ile performans odaklı sistem ve arka uç (backend) geliştirme.
 
 ---
 
-## 🧰 Teknolojiler & Araçlar
+### 🧰 Teknik Yetkinlikler
 
-### 💻 Diller
-- C
-- Java
-- Python
-
-### 🌐 Networking / Security
-- TCP/IP, Subnetting, Routing Basics
-- Linux (CLI, permissions, services)
-- Virtualization (VMware / VirtualBox)
-- FortiGate Fundamentals
-
-### 🛠️ Tools
-- Git / GitHub
-- Wireshark
-- Nmap
-- Burp Suite
-- Metasploit
+| Alan | Teknolojiler & Kavramlar |
+| :--- | :--- |
+| **Programlama & Veritabanı** | Python, C, Java (Spring Boot), SQL (PostgreSQL) |
+| **Ağ & Sistem** | TCP/IP, Subnetting, Routing & Switching (CCNA), Linux (Kali / CLI), VMware, FortiGate |
+| **Güvenlik Alanları** | Active Directory & Kerberos, OWASP Top 10, OSINT, CTI, EDR/XDR, Sistem Sıkılaştırma |
+| **Güvenlik Araçları** | Wireshark, Nmap, Burp Suite, Metasploit, ffuf, sqlmap, Hashcat |
+| **Geliştirme Ortamı** | Git, GitHub, CI/CD, SQLite, PyTorch |
 
 ---
 
-## 📌 Projelerim
-🧩 Bazı projeler:
-- 🛡️ [Local CTF & Cybersecurity RAG Assistant (Python)](https://github.com/ismailbayram32/ctf-rag-assistant) — sıfır harici bağımlılıklı, Ollama + hibrit RAG destekli yerel CTF ve siber güvenlik asistanı (CSP/CSRF korumalı Web UI, SQLite WAL, CI)
-- ✈️ [Airline Management System (Java)](https://github.com/ismailbayram32/airline-management-system) — uçuş, yolcu ve rezervasyon yönetimi üzerine Java tabanlı sistem
-- 🔴 [Triversi (3-Player Reversi)](https://github.com/ismailbayram32/triversi-game) — 3 kişilik Reversi oyunu (dinamik board, C)  
-- 📚 [Library Automation System (C)](https://github.com/ismailbayram32/library-automation-system) — linked list + CSV tabanlı mini database sistemi  
-- 🧮 [Numerical Analysis Solver (C)](https://github.com/ismailbayram32/numerical-analysis-solver) — expression parser + sayısal analiz yöntemleriyle denklem çözümü 
-- 🚀 [Turkish Language Modeling & Optimizer Benchmark](https://github.com/ismailbayram32/turkish-nlp-modeling) — PyTorch ile Türkçe veri üzerinde GD, SGD ve Adam optimizasyon algoritmalarının karşılaştırılması.
-- 🏊 [42 C Piscine Solutions](https://github.com/ismailbayram32/42-C-Piscine) — 42 Piscine havuz soruları çözümleri  
-- 🤖 [First ROS Project](https://github.com/ismailbayram32/Ilk-Ros-Denemesi) — ROS temelleri ve ilk denemeler
+### 📌 Öne Çıkan Projeler
+
+* 🛡️ **[Local CTF & Cybersecurity RAG Assistant](REPO_LINKI)** *(Python)*  
+  Sıfır harici bağımlılıkla çalışan, Ollama ve hibrit RAG mimarisi destekli yerel CTF ve siber güvenlik asistanı. CSP/CSRF korumalı Web UI, SQLite WAL mimarisi ve CI test akışı içerir.
+* 🚀 **[Turkish Language Modeling & Optimizer Benchmark](REPO_LINKI)** *(Python / PyTorch)*  
+  Türkçe veri seti üzerinde GD, SGD ve Adam optimizasyon algoritmalarının performans ve yakınsama karşılaştırması.
+* ✈️ **[Airline Management System](REPO_LINKI)** *(Java)*  
+  Uçuş, yolcu ve rezervasyon akışlarını yöneten nesne yönelimli sistem mimarisi.
+* 🧮 **[Numerical Analysis Solver](REPO_LINKI)** *(C)*  
+  Özel ifade ayrıştırıcı (expression parser) ve sayısal analiz algoritmalarıyla dinamik denklem çözücü.
+* 🔴 **[Triversi](REPO_LINKI)** *(C)*  
+  Dinamik bellek yönetimi ile geliştirilmiş 3 oyunculu Reversi strateji oyunu.
 
 ---
 
-## 🧠 İlgi Alanlarım
-- Cybersecurity
-- System Programming
-- Network Security
-- Software Development
+### ⚡ Kişisel İlgi Alanları
+Satranç ♟️ • Matematik 📐 • Formula 1 🏎️
 
 ---
 
-## 📫 İletişim
-- 📧 Mail: ismbyrm32@gmail.com  
-- 💼 LinkedIn: [linkedin.com/in/ismailbayram32](https://www.linkedin.com/in/ismailbayram32/)  
-
----
+### 📫 İletişim
+* 📧 **E-posta:** ismbyrm32@gmail.com
+* 💼 **LinkedIn:** [linkedin.com/in/ismailbayram32](https://www.linkedin.com/in/ismailbayram32)
+* 🚩 **TryHackMe:** [tryhackme.com/p/KULLANICI_ADIN](https://tryhackme.com/p/KULLANICI_ADIN)
