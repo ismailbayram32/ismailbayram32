@@ -39,6 +39,7 @@ Yıldız Teknik Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyi
 ### 📌 Projelerim
 
 - 🛡️ [Local CTF & Cybersecurity RAG Assistant](https://github.com/ismailbayram32/ctf-rag-assistant) *(Python)* — Sıfır harici bağımlılıklı, Ollama + hibrit RAG destekli yerel CTF ve siber güvenlik asistanı (CSP/CSRF korumalı Web UI, SQLite WAL, CI)
+- 🚨 [112 Emergency Dispatch System](https://github.com/ismailbayram32/112-dispatch-system) *(Java / Spring Boot / React)* — Gerçek zamanlı acil durum komuta-kontrol ve canlı harita tabanlı rota simülasyonu sistemi (STOMP WebSocket, JWT, OSRM, PostgreSQL, KVKK maskeleme)
 - 🚀 [Turkish Language Modeling & Optimizer Benchmark](https://github.com/ismailbayram32/turkish-nlp-modeling) *(Python / PyTorch)* — Türkçe veri üzerinde GD, SGD ve Adam optimizasyon algoritmalarının karşılaştırılması
 - ✈️ [Airline Management System](https://github.com/ismailbayram32/airline-management-system) *(Java)* — Uçuş, yolcu ve rezervasyon yönetimi üzerine nesne yönelimli sistem
 - 🧮 [Numerical Analysis Solver](https://github.com/ismailbayram32/numerical-analysis-solver) *(C)* — Expression parser + sayısal analiz yöntemleriyle denklem çözümü
